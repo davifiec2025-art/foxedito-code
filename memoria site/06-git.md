@@ -12,11 +12,11 @@ Mensagem: Primeira versão do site FoxEditor — tema Midnight (Hallmark)
 ## Repositório Remoto
 URL: https://github.com/davifiec2025-art/foxedito-code
 Tipo: público
-Status: push em execução (aguardando autenticação no navegador)
+Status: push concluído — origin/main sincronizado com main local (tracking configurado)
 
 ## Configuração Git
 user.name: LAINE
 user.email: laine@local
 
 ## Observação
-O push está aguardando autenticação no GitHub via navegador. Após autenticar, o push será concluído automaticamente.
+O push para o GitHub foi concluído com sucesso. Não há mais autenticação pendente. O próximo passo é conectar o repositório ao Netlify para deploy automático (netlify.app → Add new site → Import existing project).

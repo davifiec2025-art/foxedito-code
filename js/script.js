@@ -229,27 +229,76 @@ function initBackToTop() {
   });
 }
 
-// ---------- Formulário de contato ----------
+// ---------- Formulário de contato (Supabase) ----------
 function initContactForm() {
   const form = document.getElementById("contatoForm");
   if (!form) return;
-  form.addEventListener("submit", (e) => {
+
+  const supabaseUrl = window.SUPABASE_URL;
+  const supabaseKey = window.SUPABASE_ANON_KEY;
+  const supabaseReady = supabaseUrl && supabaseKey && window.supabase;
+
+  if (!supabaseReady) {
+    console.warn("Supabase não configurado: defina SUPABASE_URL e SUPABASE_ANON_KEY em contato.html.");
+  }
+
+  const supabase = supabaseReady ? window.supabase.createClient(supabaseUrl, supabaseKey) : null;
+
+  form.addEventListener("submit", async (e) => {
     e.preventDefault();
     const btn = form.querySelector('button[type="submit"]');
     const original = btn.textContent;
+    const status = form.querySelector(".form-status") || criarStatus(form);
     btn.textContent = "Enviando…";
     btn.disabled = true;
-    setTimeout(() => {
+    status.textContent = "";
+    status.className = "form-status";
+
+    const payload = {
+      nome: form.nome.value.trim(),
+      email: form.email.value.trim(),
+      mensagem: form.mensagem.value.trim()
+    };
+
+    if (!supabase) {
+      status.textContent = "Supabase não configurado. Mensagem não enviada.";
+      status.className = "form-status err";
+      btn.textContent = original;
+      btn.disabled = false;
+      return;
+    }
+
+    try {
+      const { error } = await supabase.from("contato_mensagens").insert([payload]);
+      if (error) throw error;
       btn.textContent = "Mensagem enviada!";
       btn.style.background = "#22c55e";
+      status.textContent = "Sua solicitação de orçamento foi enviada com sucesso.";
+      status.className = "form-status ok";
       form.reset();
-      setTimeout(() => {
-        btn.textContent = original;
-        btn.disabled = false;
-        btn.style.background = "";
-      }, 2000);
-    }, 1200);
+    } catch (err) {
+      console.error(err);
+      status.textContent = "Erro ao enviar. Tente novamente mais tarde.";
+      status.className = "form-status err";
+      btn.textContent = original;
+    }
+
+    btn.disabled = false;
+    setTimeout(() => {
+      btn.textContent = original;
+      btn.style.background = "";
+      status.textContent = "";
+    }, 4000);
   });
+
+  function criarStatus(form) {
+    const el = document.createElement("p");
+    el.className = "form-status";
+    el.style.marginTop = "var(--space-sm)";
+    el.style.fontSize = "var(--text-sm)";
+    form.appendChild(el);
+    return el;
+  }
 }
 
 // ---------- Theme toggle (dark por padrão, mantém escolha) ----------

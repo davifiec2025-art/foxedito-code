@@ -43,8 +43,11 @@ body {
   font-family: "Inter", system-ui, -apple-system, sans-serif;
   line-height: 1.6;
   overflow-x: hidden;
-  writing-mode: horizontal-tb;
-  text-orientation: mixed;
+}
+
+* {
+  writing-mode: horizontal-tb !important;
+  text-orientation: mixed !important;
 }
 
 /* ---------- Tipografia ---------- */

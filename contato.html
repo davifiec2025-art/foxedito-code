@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato | FoxEditor</title>
+  <meta name="description" content="Solicite um orçamento de edição de vídeo. Nome, e-mail, mensagem e redes sociais da FoxEditor." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <div id="loader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="brand">Fox<span>Editor</span></a>
+      <button class="mobile-menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre Mim</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="diferenciais.html">Diferenciais</a></li>
+        <li><a href="depoimentos.html">Depoimentos</a></li>
+        <li><a href="processo.html">Processo</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Alternar tema">🌙</button>
+        <a href="contato.html" class="btn btn-primary">Solicitar Orçamento</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section reveal" id="main">
+    <div class="container contato-grid">
+      <div class="form-glass reveal-delay-1">
+        <h2 style="margin-bottom:1.5rem; color:var(--white); font-family:'Poppins',sans-serif;">Solicitar Orçamento</h2>
+        <form id="contatoForm" novalidate>
+          <div class="form-group">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Conte sobre o seu vídeo…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Solicitar Orçamento</button>
+        </form>
+      </div>
+
+      <div class="reveal-delay-2">
+        <h2 style="margin-bottom:1.5rem; color:var(--white); font-family:'Poppins',sans-serif;">Entre em contato</h2>
+        <div class="info-item">
+          <div class="info-icon">✉️</div>
+          <div class="info-text">
+            <h4>E-mail</h4>
+            <p>davifiec2025@gmail.com</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">💬</div>
+          <div class="info-text">
+            <h4>WhatsApp</h4>
+            <p>(19) 99782-28164</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📷</div>
+          <div class="info-text">
+            <h4>Instagram</h4>
+            <p>@_fox_editor</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">🎮</div>
+          <div class="info-text">
+            <h4>Discord</h4>
+            <p>Servidor FoxEditor</p>
+          </div>
+        </div>
+        <div class="sociais">
+          <a href="https://wa.me/5519978228164" class="social-link" aria-label="WhatsApp">💬</a>
+          <a href="https://ig.me/m/_fox_editor" class="social-link" aria-label="Instagram">📷</a>
+          <a href="https://discord.com/channels/1531424101942689852/1531424339151425627" class="social-link" aria-label="Discord">🎮</a>
+          <a href="mailto:davifiec2025@gmail.com" class="social-link" aria-label="E-mail">✉️</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">Fox<span>Editor</span></a>
+        <p>Edição de vídeo com foco em retenção, cortes dinâmicos e conteúdo que prende a atenção.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Rápido</h4>
+        <ul>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="portfolio.html">Portfólio</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacidade.html">Política de privacidade</a></li>
+          <li><a href="termos.html">Termos de uso</a></li>
+          <li><a href="cookies.html">Política de cookies</a></li>
+          <li><a href="reembolso.html">Reembolso</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="sobre.html">Sobre Mim</a></li>
+          <li><a href="processo.html">Processo</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 FoxEditor • Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5519978228164" class="btn whatsapp-float" aria-label="WhatsApp">💬 WhatsApp</a>
+  <button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

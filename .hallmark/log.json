@@ -1,0 +1,40 @@
+[
+  {
+    "shape": "editorial hire page",
+    "theme": "midnight",
+    "genre": "atmospheric",
+    "job": "hire",
+    "hero": "Settled",
+    "nav": "edge-aligned",
+    "footer": "mast",
+    "imagery": "library stand-ins in slots",
+    "signature": "o contato direto no hero e depois do trabalho",
+    "sections": [
+      "Hero",
+      "Serviços (rows)",
+      "Processo (steps)",
+      "Diferenciais (perks)",
+      "Portfólio (grid)",
+      "Contato",
+      "Footer"
+    ],
+    "waived": [],
+    "prompt": "use essa skill no site",
+    "axes": [
+      "midnight-blue",
+      "Mona Sans expanded",
+      "azure"
+    ],
+    "posture": "committed",
+    "contrast": "pass",
+    "fold": "pass",
+    "fingerprint": {
+      "P": 5,
+      "H": 4,
+      "E": 4,
+      "S": 4,
+      "R": 4,
+      "V": 4
+    }
+  }
+]

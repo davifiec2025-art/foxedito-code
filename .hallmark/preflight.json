@@ -1,0 +1,24 @@
+{
+  "signals": {
+    "design_md": false,
+    "brand_spec": false,
+    "fonts": ["Mona Sans", "ui-sans-serif", "system-ui"],
+    "palette": "midnight-blue paper, cool white ink, azure accent",
+    "spacing": "Hallmark scale",
+    "motion": "atmospheric fade only",
+    "framework": "vanilla HTML/CSS/JS",
+    "product": "none reachable — stand-ins in slots"
+  },
+  "ask_once_inferred": {
+    "material": "Editor de vídeo para redes sociais (YouTube, Reels, Shorts, TikTok, anúncios, gameplays, videoclipes) — sem fotos reais, usar stand-ins da biblioteca Hallmark",
+    "audience": "Criadores de conteúdo e marcas que precisam de edição de vídeo",
+    "use": "Solicitar orçamento / contratar serviços de edição",
+    "tone": "luxury",
+    "vibe": "frio, premium, cinematográfico",
+    "anchor_colour": "azul meia-noite / oklch(230 hue)"
+  },
+  "genre": "atmospheric",
+  "theme": "midnight",
+  "job": "hire",
+  "deal": "2/3, seed foxeditor-editor-video-intermediario-130c·c5f3133c·2026-12-23·r0"
+}
